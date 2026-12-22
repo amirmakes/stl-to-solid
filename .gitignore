@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+occ-venv/
+# outputs from running the examples
+*.stl
+*.npy
+*.brep
+*.step
+*.png
+*_measure.json
+*.zip
